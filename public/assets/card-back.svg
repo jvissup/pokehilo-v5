@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1f2937"/>
+    </linearGradient>
+    <pattern id="p" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M0 20h40M20 0v40" stroke="#374151" stroke-width="2" opacity="0.35"/>
+    </pattern>
+  </defs>
+  <rect x="18" y="18" width="564" height="804" rx="28" fill="url(#g)" stroke="#9ca3af" stroke-width="4"/>
+  <rect x="40" y="40" width="520" height="760" rx="24" fill="url(#p)" opacity="0.9"/>
+  <g opacity="0.9">
+    <circle cx="300" cy="420" r="170" fill="none" stroke="#e5e7eb" stroke-width="10"/>
+    <circle cx="300" cy="420" r="110" fill="none" stroke="#e5e7eb" stroke-width="10" opacity="0.55"/>
+    <circle cx="300" cy="420" r="55" fill="#e5e7eb" opacity="0.55"/>
+  </g>
+  <text x="300" y="110" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="34" fill="#e5e7eb" opacity="0.9">POKÉMON HI-LO</text>
+  <text x="300" y="760" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="20" fill="#e5e7eb" opacity="0.7">Local Image Placeholder</text>
+</svg>

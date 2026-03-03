@@ -1,0 +1,15 @@
+{
+  "name": "pokemon-hilo-standalone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone Pokemon price hi-lo game (CAD only, local images).",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "missing-images": "node scripts/missing-images.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "csv-parse": "^5.5.0"
+  }
+}

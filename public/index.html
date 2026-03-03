@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Pokémon Hi‑Lo (Standalone)</title>
+  <link rel="stylesheet" href="/styles.css"/>
+</head>
+<body>
+  <header>
+    <div class="title">Pokémon Hi‑Lo</div>
+    <div class="meta">
+      <div class="badge" id="timerBadge">⏱️ 8.0s</div>
+      <div class="badge" id="streakBadge">🔥 Streak: 0</div>
+    </div>
+  </header>
+
+  <main>
+    <div class="panel">
+      <div class="row">
+        <div style="flex:2; min-width:360px;">
+          <div class="cards">
+            <div class="cardWrap current">
+              <div class="cardLabel">Current card</div>
+              <div class="cardImg"><img id="currentImg" alt="Current card"/></div>
+            </div>
+
+            <div class="cardWrap previous">
+              <div class="cardLabel">Previous card</div>
+              <div class="cardImg"><img id="previousImg" alt="Previous card"/></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="prompt" id="prompt">Press start to play.</div>
+          <div class="subprompt" id="subprompt">Round 1: guess whether the current card is more or less than <b>$40 CAD</b>. After that, compare to the previous card.</div>
+
+          <div class="buttons">
+            <button class="primary" id="btnStart">Start game</button>
+            <button class="primary" id="btnMore" disabled>More</button>
+            <button class="danger" id="btnLess" disabled>Less</button>
+          </div>
+
+          <div class="kpi">
+            <div class="chip" id="roundChip">Round: —</div>
+            <div class="chip" id="remainingChip">Remaining: —</div>
+          </div>
+
+          <div class="statusLine" id="statusLine"></div>
+          <div class="toast" id="toast" style="display:none;"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="overlay" id="overlay">
+    <div class="modal">
+      <h2 id="overTitle">Game over</h2>
+      <p id="overBody"></p>
+      <div class="buttons">
+        <button class="primary" id="btnRestart">Play again</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

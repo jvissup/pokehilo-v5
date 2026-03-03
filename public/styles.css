@@ -1,0 +1,234 @@
+:root{
+  --bg:#0b1020;
+  --panel:#111827;
+  --panel2:#0f172a;
+  --text:#e5e7eb;
+  --muted:#9ca3af;
+  --accent:#22c55e;
+  --danger:#ef4444;
+  --border:rgba(255,255,255,0.12);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+  background: radial-gradient(1000px 600px at 20% 10%, rgba(34,197,94,0.18), transparent 45%),
+              radial-gradient(900px 500px at 80% 0%, rgba(59,130,246,0.15), transparent 45%),
+              var(--bg);
+  color:var(--text);
+}
+
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:16px 20px;
+  border-bottom:1px solid var(--border);
+  background:rgba(17,24,39,0.6);
+  backdrop-filter: blur(10px);
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+header .title{
+  font-weight:800;
+  letter-spacing:0.5px;
+}
+
+header .meta{
+  display:flex;
+  gap:14px;
+  align-items:center;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.badge{
+  padding:6px 10px;
+  border:1px solid var(--border);
+  border-radius:999px;
+  background:rgba(15,23,42,0.6);
+}
+
+main{
+  max-width:1100px;
+  margin:0 auto;
+  padding:20px;
+}
+
+.panel{
+  border:1px solid var(--border);
+  background:rgba(17,24,39,0.65);
+  border-radius:18px;
+  padding:18px;
+  box-shadow: 0 18px 50px rgba(0,0,0,0.35);
+}
+
+.row{
+  display:flex;
+  gap:16px;
+  align-items:stretch;
+  flex-wrap:wrap;
+}
+
+.cards{
+  display:flex;
+  gap:18px;
+  align-items:flex-start;
+  justify-content:flex-start;
+  flex-wrap:wrap;
+  padding:12px 4px;
+}
+
+.cardWrap{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.cardLabel{
+  color:var(--muted);
+  font-size:13px;
+  letter-spacing:0.2px;
+}
+
+.cardImg{
+  border-radius:18px;
+  border:1px solid var(--border);
+  background:rgba(0,0,0,0.2);
+  overflow:hidden;
+}
+
+.cardImg img{
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.current{
+  width:360px;
+}
+
+.previous{
+  width:240px;
+  opacity:0.92;
+}
+
+@media (max-width: 700px){
+  .current{width:100%}
+  .previous{width:70%}
+}
+
+.controls{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  min-width:280px;
+  flex:1;
+}
+
+.prompt{
+  font-size:20px;
+  font-weight:800;
+  line-height:1.2;
+}
+
+.subprompt{
+  color:var(--muted);
+  font-size:14px;
+}
+
+.buttons{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+button{
+  border:1px solid var(--border);
+  background:rgba(15,23,42,0.75);
+  color:var(--text);
+  padding:12px 14px;
+  border-radius:14px;
+  font-weight:800;
+  cursor:pointer;
+  transition: transform .06s ease, background .15s ease, border-color .15s ease;
+}
+
+button:hover{transform: translateY(-1px); border-color: rgba(255,255,255,0.22);}
+button:active{transform: translateY(0px);}
+button.primary{
+  background: rgba(34,197,94,0.2);
+  border-color: rgba(34,197,94,0.35);
+}
+button.danger{
+  background: rgba(239,68,68,0.18);
+  border-color: rgba(239,68,68,0.35);
+}
+
+button:disabled{
+  opacity:0.55;
+  cursor:not-allowed;
+  transform:none !important;
+}
+
+.kpi{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-top:8px;
+}
+
+.kpi .chip{
+  padding:8px 10px;
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:rgba(15,23,42,0.6);
+  color:var(--muted);
+  font-size:14px;
+}
+
+.statusLine{
+  margin-top:8px;
+  font-size:14px;
+  color:var(--muted);
+}
+
+.toast{
+  margin-top:10px;
+  padding:10px 12px;
+  border-radius:14px;
+  border:1px solid var(--border);
+  background:rgba(15,23,42,0.6);
+  color:var(--muted);
+}
+
+.toast.good{border-color:rgba(34,197,94,0.35); color:#d1fae5; background:rgba(34,197,94,0.13);}
+.toast.bad{border-color:rgba(239,68,68,0.35); color:#fee2e2; background:rgba(239,68,68,0.12);}
+
+.overlay{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.6);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  z-index:50;
+}
+
+.overlay .modal{
+  max-width:520px;
+  width:100%;
+  border:1px solid var(--border);
+  border-radius:20px;
+  background:rgba(17,24,39,0.92);
+  padding:18px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.modal h2{margin:0 0 6px 0;}
+.modal p{margin:0 0 14px 0; color:var(--muted);}
